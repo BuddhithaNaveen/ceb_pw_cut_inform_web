@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form - Ceylon Electricity Board</title>
+    <link rel="stylesheet" href="registation.css">
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="TE=edga">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" href=".//image/icon.png">
+    <title>Ceylon Electricity Board</title>
+
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- <link rel="stylesheet" href="footer.css"> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Play&display=swap" rel="stylesheet">
+</head>
+
+<body style="background-image: url('image/registation.jpg');">
+
+    <table class="headingLinks" border="0" style="width: 100%; height: 100%;">
+        <tr>
+            <td colspan="2"> <img src="image/cebWithLogo.jpg" alt="Ceylon Electricity Board"></td>
+            <td align="right" width="100px"></td>
+            <td align="left" width="310px">
+                <h3>
+                    <a class="a" href="index.html"><b> Home</b></a> |
+                    <a class="a" href="register.html"><b>Register</b></a> |
+                    <a class="a" href="login.html"><b>Log In</b></a> |
+                    <a class="a" href="contact_us.html"><b>Contact Us</b> </a>
+                </h3>
+            </td>
+        </tr>
+    </table>
+
+    <div class="container">
+        <form id="registration-form" action="registation_process.php" method="post" onsubmit="return validateForm()">
+            <h1>Registration Form</h1>
+            <div class="form-group">
+                <label for="account_no">Account No:</label>
+                <input type="text" id="account_no" name="account_no" required>
+            </div>
+            <div class="form-group">
+                <label for="first_name">First Name:</label>
+                <input type="text" id="first_name" name="first_name" required>
+            </div>
+            <div class="form-group">
+                <label for="last_name">Last Name:</label>
+                <input type="text" id="last_name" name="last_name" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <div class="form-group">
+                <label for="confirm_password">Confirm Password:</label>
+                <input type="password" id="confirm_password" name="confirm_password" required
+                    oninput="validatePassword()">
+            </div>
+            <div class="form-group">
+                <label for="address">Address:</label>
+                <textarea id="address" name="address" required></textarea>
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="contact_no">Contact No:</label>
+                <input type="tel" id="contact_no" name="contact_no" required>
+            </div>
+            <div class="form-group">
+                <label for="Province">Your Province: </label>
+                <select name="Province" id="provinceSelect" onchange="updateDistricts()">
+                    <option value="Central">Central</option>
+                    <option value="Eastern">Eastern</option>
+                    <option value="North_central">North Central</option>
+                    <option value="Northern">Northern</option>
+                    <option value="North_western">North Western</option>
+                    <option value="Sabaragamuwa">Sabaragamuwa</option>
+                    <option value="Southern">Southern</option>
+                    <option value="Uva">Uva</option>
+                    <option value="Western">Western</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="District">Your District: </label>
+                <select name="District" id="districtSelect">
+                    <option value="Kandy">Kandy</option>
+                    <option value="Trincomalee">Trincomalee</option>
+                    <option value="Anuradhapura">Anuradhapura</option>
+                    <option value="Jaffna">Jaffna</option>
+                    <option value="Kurunegala">Kurunegala</option>
+                    <option value="Puttalam">Puttalam</option>
+                    <option value="Kegalle">Kegalle</option>
+                    <option value="Galle">Galle</option>
+                    <option value="Badulla">Badulla</option>
+                    <option value="Colombo">Colombo</option>
+                </select>
+            </div>
+            <div class="combo">
+                <button type="submit">Register</button>
+            </div>
+        </form>
+    </div>
+    <footer>
+        <div class="footer">
+            <div class="row">
+                <a href="#"><i class="fa fa-facebook"></i></a>
+                <a href="#"><i class="fa fa-instagram"></i></a>
+                <a href="#"><i class="fa fa-youtube"></i></a>
+                <a href="#"><i class="fa fa-twitter"></i></a>
+            </div>
+
+            <div class="row">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="contact_us.html">Contact us</a></li>
+                </ul>
+            </div>
+
+            <div class="row">
+                Copyright © 2021 Inferno - All rights reserved || Designed By: Naveen & Ishan
+            </div>
+        </div>
+    </footer>
+    <script src="registation_validation.js"></script>
+</body>
+
+</html>

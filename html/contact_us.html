@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | CEB</title>
+
+
+    <link rel="icon" type="image/png" href=".//image/icon.png">
+    <title>Ceylon Electricity Board</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Play&display=swap" rel="stylesheet">
+
+    <style>
+        /* styles.css */
+        body {
+            background: url('image/contact_us.jpg') no-repeat;
+            background-size: cover;
+
+        }
+
+        .headingLinks {
+            background-color: #492323;
+            color: rgb(255, 255, 255);
+            border: 1px solid rgb(251, 251, 251);
+            margin: 2px;
+            padding: 2px;
+        }
+
+        .a {
+            color: rgb(255, 255, 255);
+        }
+
+        .container {
+            align-items: center;
+            display: flex;
+            justify-content: space-between;
+            margin: 20px;
+            padding-top: 0px;
+            padding-left: 50px;
+        }
+
+        form {
+            flex: 1;
+            padding: 20px;
+            background-color: #f3f3f3;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        form .form-group {
+            margin: 10px 0;
+        }
+
+        form label {
+            display: block;
+        }
+
+        form input[type="text"],
+        form input[type="email"],
+        form input[type="tel"],
+        form textarea {
+            width: 90%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: #007bff;
+            color: #fff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .contact-info {
+            flex: 1;
+            padding: 20px;
+        }
+
+        .social-icons img {
+            width: 30px;
+            margin: 0 5px;
+        }
+
+        address {
+            font-style: normal;
+        }
+
+        details {
+            color: #eaeef1;
+        }
+    </style>
+</head>
+
+<body>
+    <table class="headingLinks" border="0" style="width: 100%; height: 100%;">
+        <tr>
+            <td colspan="2"> <img src="image/cebWithLogo.jpg" alt="Ceylon Electricity Board"></td>
+            <td align="right" width="100px"></td>
+            <td align="left" width="310px">
+                <h3>
+                    <a class="a" href="index.html"><b> Home</b></a> |
+                    <a class="a" href="register.html"><b>Register</b></a> |
+                    <a class="a" href="login.html"><b>Log In</b></a> |
+                    <a class="a" href="contact_us.html"><b>Contact Us</b> </a>
+                </h3>
+            </td>
+        </tr>
+    </table>
+    <header>
+        <h1 class="container" style="color: #fff;">Contact Us</h1>
+    </header>
+    <div class="container">
+        <form id="contact-form">
+            <div class="form-group">
+                <label for="name">Enter Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Enter Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="contact">Your Contact:</label>
+                <input type="tel" id="contact" name="contact" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Enter Your Message:</label>
+                <textarea id="message" name="message" required></textarea>
+            </div>
+            <button type="submit">Submit</button>
+        </form>
+        <div class="contact-info">
+            
+            <h2 style="color: #fff;">Visit Us:</h2>
+            <address style="color: #fff;">
+                Our Address: 123 Main Street, Colombo, Sri Lanka
+            </address>
+            <p style="color: #fff;">Opening Times: Mon-Fri 9:00 AM - 5:00 PM</p>
+            <p style="color: #fff;">Email Address: <a style="color: #a09c9c;"
+                    href="mailto:ceylonelectricityboard@email.com">ceylonelectricityboard@email.com</a></p>
+        </div>
+    </div>
+
+    <footer>
+        <link rel="footer" href="footer.html">
+
+        <div class="footer">
+            <div class="row">
+                <a href="#"><i class="fa fa-facebook"></i></a>
+                <a href="#"><i class="fa fa-instagram"></i></a>
+                <a href="#"><i class="fa fa-youtube"></i></a>
+                <a href="#"><i class="fa fa-twitter"></i></a>
+            </div>
+
+            <div class="row">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="contact_us.html">Contact us</a></li>
+                </ul>
+            </div>
+
+            <div class="row">
+                Copyright © 2021 Inferno - All rights reserved || Designed By: Naveen & Ishan
+            </div>
+        </div>
+    </footer>
+    <!-- <script src="script.js"></script> -->
+</body>
+
+</html>
